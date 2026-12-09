@@ -1,16 +1,82 @@
-# React + Vite
+# Turnora
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Turnora** is a React-based queue management app that helps customers join service queues and track their wait, while staff manage customer tokens.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Customer and staff roles
+- Customer queue joining and token generation
+- Queue position and estimated wait-time display
+- Staff dashboard to view waiting customers and call the next customer
+- Queue status and centre availability indicators
+- Pause-centre support
+- Crowd status information
+- Dark and light theme settings
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- JavaScript
+- Vite
+- CSS
+- Browser Local Storage
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+
+- Node.js and npm installed
+
+### Installation
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/dishika287/Turnora.git
+   ```
+
+2. Move into the project folder:
+
+   ```bash
+   cd Turnora
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL shown in your terminal.
+
+## Project Structure
+
+```text
+Turnora/
+├── public/
+├── src/
+│   ├── assets/
+│   ├── components/
+│   ├── pages/
+│   ├── styles/
+│   └── utils/
+├── package.json
+└── README.md
+```
+
+## Future Improvements
+
+- Complete remaining features and test the full customer and staff flow
+- Improve validation and error handling
+- Explore a backend and database for persistent, shared queue data
+- Deploy the application
+
+## Author
+
+Dishika Rustagi
